@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Question For You ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+}
+
+.card{
+    width:400px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+}
+
+h1{
+    color:#ff4d6d;
+    margin-bottom:15px;
+}
+
+p{
+    color:#555;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+button{
+    border:none;
+    padding:12px 28px;
+    margin:10px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#yes:hover{
+    transform:scale(1.1);
+}
+
+#no{
+    background:#ddd;
+}
+
+#message{
+    margin-top:25px;
+    font-size:20px;
+    font-weight:bold;
+    color:#ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Hi Piatot ❤️</h1>
+
+    <p>
+        I've been thinking about this for quite some time, and I wanted to be honest with you about how I feel. Getting to know you has been something I genuinely enjoy, and the more we talk and spend time together, the more I appreciate the kind of person you are.
+        <br><br>
+        I truly want us to take a proper step toward building a deeper connection. I don't want to rush anything or make you feel pressured—I simply want the chance to know you better, create meaningful memories together, and see where this journey could lead us.
+        <br><br>
+        With that in mind, I wanted to ask you something that's been on my heart: Would you allow me to court you? I promise to respect your boundaries, your time, and your decisions every step of the way. No matter what your answer is, I'll always be grateful for your honesty and for the opportunity to tell you how I feel.
+    </p>
+
+    <button id="yes" onclick="yesAnswer()">Yes ❤️</button>
+    <button id="no" onclick="noAnswer()">No</button>
+
+    <div id="message"></div>
+</div>
+
+<script>
+function yesAnswer(){
+    document.getElementById("message").innerHTML =
+    "Thank you! I'll do my best to treat you with kindness, honesty, and respect.";
+}
+
+function noAnswer(){
+    document.getElementById("message").innerHTML =
+    "Thank you for being honest. I respect your decision and wish you all the best.";
+}
+</script>
+
+</body>
+</html>
